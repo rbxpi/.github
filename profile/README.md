@@ -4,4 +4,4 @@ It is designed to be compatible with Luau in the Roblox development environment,
 
 **RbxPI** is used by Roblox game developers to write code without reinventing the wheel. To foster collaboration within the community and the sharing of new tools, we've chosen to make all our projects open source. This allows us to give you control over what you put in your projects and also guarantees a certain level of security.
 
-The main [RbxPI repository](https://github.com/rbxpi/warehouse) hosts the source code and various packages of the standard library. We try to keep it regularly updated to maintain security across our different projects.
+The main [RbxPI repository](https://github.com/rbxpi/rbxpi-core) hosts the source code and various packages of the standard library. We try to keep it regularly updated to maintain security across our different projects.
