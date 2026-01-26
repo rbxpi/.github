@@ -1,4 +1,4 @@
-[RbxPI]() groups together all the official Roblox Package Index repositories.
+[RbxPI](https://rbxpi.github.io/) groups together all the official Roblox Package Index repositories.
 
 It is designed to be compatible with Luau in the Roblox development environment, as well as with any future versions of Luau. RbxPI encourages you to use it in all your new projects and even your older ones. Importing it is quick and easy, without requiring you to change your entire code logic. RbxPI also encourages you to create and share new packages to further expand its community and offer a wide selection of packages that are becoming essential for both seasoned and novice developers.
 
